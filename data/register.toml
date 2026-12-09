@@ -117,6 +117,12 @@ date = "7 Oct 2026"
 note = "Clive Sequestration Facility 2025 value added from Alberta Petrinex data."
 
 [[news]]
+outlet = "Geographical"
+published = "2026-11-24"
+title = "Can we bury our way out of the climate crisis?"
+url = "https://geographical.co.uk/science-environment/digging-deep"
+
+[[news]]
 outlet = "Carbon Pulse"
 published = "2026-10-30"
 title = "DATA DIVE: US, Brazil account for significant majority of global CO2 storage"
